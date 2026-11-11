@@ -22,14 +22,6 @@ The application provides a convenient way to manage library resources, member in
 * FXML
 * CSS
 
-## 🚀 Getting Started
-
-1. Clone or download this repository.
-2. Open the project in IntelliJ IDEA.
-3. Allow Maven to load the required dependencies.
-4. Run the main application class to launch Athenaeum.
-
-Ensure you have a compatible JDK and the required project dependencies configured before running the application.
 
 ## 📸 Screenshots
 
