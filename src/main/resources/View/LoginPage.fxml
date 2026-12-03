@@ -10,73 +10,188 @@
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
-<?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="450.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.login.LoginPageController">
+<AnchorPane prefHeight="620.0" prefWidth="1000.0"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controllers.login.LoginPageController">
 
    <children>
-      <HBox prefHeight="450.0" prefWidth="700.0">
-         <ImageView fitHeight="450.0" fitWidth="305.0" pickOnBounds="true" preserveRatio="false">
-            <image>
-               <Image url="@../Img/photo_2026-10-15_23-07-47.jpg" />
-            </image>
-         </ImageView>
-         <VBox alignment="CENTER" prefWidth="400.0" spacing="15.0" style="-fx-background-color: #f7f3ed;">
+      <HBox prefHeight="620.0" prefWidth="1000.0"
+            styleClass="main-container">
 
-            <padding>
-               <Insets bottom="25.0" left="30.0" right="30.0" top="25.0" />
-            </padding>
+         <children>
+            <StackPane prefWidth="490.0"
+                       minWidth="490.0"
+                       maxWidth="490.0"
+                       styleClass="image-section">
 
-            <children>
-               <Label style="-fx-text-fill: #8c6a47; -fx-font-size: 25px; -fx-font-family: Georgia;" text="Athenaeum Library">
-                  <font>
-                     <Font name="Georgia" size="25.0" />
-                  </font>
-               </Label>
+               <children>
+                  <ImageView fitWidth="490.0"
+                             fitHeight="620.0"
+                             preserveRatio="false"
+                             pickOnBounds="true">
+                     <image>
+                        <Image url="@../Img/photo_2026-10-15_23-07-47.jpg"/>
+                     </image>
+                  </ImageView>
 
-               <Label text="Welcome Back">
-                  <font>
-                     <Font name="Georgia" size="19.0" />
-                  </font>
-               </Label>
+                  <Region styleClass="image-overlay"/>
 
-               <Label style="-fx-text-fill: #8c8175;" text="Please log in to continue" />
+                  <VBox alignment="CENTER_LEFT" spacing="0.0">
+                     <padding>
+                        <Insets top="40.0" right="40.0"
+                                bottom="45.0" left="45.0"/>
+                     </padding>
 
-               <VBox spacing="7.0">
-                  <children>
-                     <Label text="Username" />
+                     <children>
+                        <HBox alignment="CENTER_LEFT" spacing="13.0">
+                           <children>
+                              <StackPane prefWidth="48.0"
+                                         prefHeight="48.0"
+                                         styleClass="logo-box">
+                                 <children>
+                                    <Label text="A"
+                                           styleClass="logo-letter"/>
+                                 </children>
+                              </StackPane>
 
-                     <TextField fx:id="txtUsername" prefHeight="35.0" promptText="Enter Username" />
-                  </children>
-               </VBox>
+                              <VBox spacing="3.0">
+                                 <children>
+                                    <Label text="ATHENAEUM"
+                                           styleClass="brand-name"/>
+                                    <Label text="LIBRARY MANAGEMENT"
+                                           styleClass="brand-subtitle"/>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
 
-               <VBox spacing="7.0">
-                  <children>
-                     <Label text="Password" />
+                        <Region prefHeight="240.0"/>
 
-                     <PasswordField fx:id="txtPassword" prefHeight="35.0" promptText="Enter Password" />
-                  </children>
-               </VBox>
+                        <Label text="A world of&#10;knowledge awaits."
+                               wrapText="true"
+                               styleClass="image-heading"/>
 
-               <HBox alignment="CENTER" spacing="12.0">
-                  <children>
-                     <Button fx:id="btnLogin" mnemonicParsing="false" onAction="#btnLoginOnAction" prefHeight="38.0" prefWidth="145.0" text="Login" />
+                        <Region prefHeight="18.0"/>
 
-                     <Button fx:id="btnReset" mnemonicParsing="false" onAction="#btnResetOnAction" prefHeight="38.0" prefWidth="100.0" style="-fx-background-color: #e8ded0;                                            -fx-text-fill: #6f5034;" text="Reset" />
-                  </children>
-               </HBox>
+                        <Region prefHeight="2.0"
+                                maxWidth="48.0"
+                                styleClass="gold-line"/>
 
-               <Label style="-fx-text-fill: #8c6a47;                                   -fx-font-size: 10px;" text="KNOWLEDGE  •  COMMUNITY  •  GROWTH" />
+                        <Region prefHeight="18.0"/>
 
-            </children>
-         </VBox>
+                        <Label text="Discover new perspectives.&#10;Explore endless possibilities."
+                               wrapText="true"
+                               styleClass="image-description"/>
 
+                        <Region prefHeight="35.0"/>
+
+                        <Label text="KNOWLEDGE  •  COMMUNITY  •  GROWTH"
+                               styleClass="image-footer"/>
+                     </children>
+                  </VBox>
+               </children>
+            </StackPane>
+
+            <VBox alignment="CENTER"
+                  prefWidth="510.0"
+                  spacing="0.0"
+                  styleClass="login-section">
+
+               <padding>
+                  <Insets top="50.0" right="65.0"
+                          bottom="45.0" left="65.0"/>
+               </padding>
+
+               <children>
+                  <VBox spacing="12.0">
+                     <children>
+                        <Label text="MEMBER ACCESS"
+                               styleClass="section-label"/>
+
+                        <Label text="Welcome back."
+                               styleClass="welcome-heading"/>
+
+                        <Label text="Your gateway to knowledge starts here."
+                               wrapText="true"
+                               styleClass="welcome-description"/>
+                     </children>
+                  </VBox>
+
+                  <Region prefHeight="45.0"/>
+
+                  <VBox spacing="10.0">
+                     <children>
+                        <Label text="USERNAME"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="txtUsername"
+                                   prefHeight="48.0"
+                                   promptText="Enter your username"
+                                   styleClass="login-input"/>
+                     </children>
+                  </VBox>
+
+                  <Region prefHeight="23.0"/>
+
+                  <VBox spacing="10.0">
+                     <children>
+                        <Label text="PASSWORD"
+                               styleClass="field-label"/>
+
+                        <PasswordField fx:id="txtPassword"
+                                       prefHeight="48.0"
+                                       promptText="Enter your password"
+                                       styleClass="login-input"/>
+                     </children>
+                  </VBox>
+
+                  <Region prefHeight="35.0"/>
+
+                  <VBox spacing="13.0">
+                     <children>
+                        <Button fx:id="btnLogin"
+                                text="Sign In"
+                                onAction="#btnLoginOnAction"
+                                mnemonicParsing="false"
+                                prefHeight="49.0"
+                                maxWidth="Infinity"
+                                styleClass="login-button"/>
+
+                        <Button fx:id="btnReset"
+                                text="Clear Fields"
+                                onAction="#btnResetOnAction"
+                                mnemonicParsing="false"
+                                prefHeight="43.0"
+                                maxWidth="Infinity"
+                                styleClass="reset-button"/>
+                     </children>
+                  </VBox>
+
+                  <Region prefHeight="45.0"/>
+
+                  <VBox alignment="CENTER" spacing="15.0">
+                     <children>
+                        <Region prefHeight="1.0"
+                                maxWidth="Infinity"
+                                styleClass="divider"/>
+
+                        <Label text="A PLACE FOR EVERY STORY."
+                               styleClass="footer-text"/>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </children>
       </HBox>
    </children>
 
    <stylesheets>
-      <URL value="@../style.css" />
+      <URL value="@../style.css"/>
    </stylesheets>
 
 </AnchorPane>
